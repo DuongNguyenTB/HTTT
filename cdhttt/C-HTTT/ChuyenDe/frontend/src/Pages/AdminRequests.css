@@ -1,0 +1,9 @@
+.admin-requests-page{ padding: 80px 20px }
+.req-list{ display:flex; flex-direction:column; gap:12px; margin-top:12px }
+.req-item{ display:flex; justify-content:space-between; align-items:center; background:#0c1724; padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.04) }
+.req-main strong{ font-size:15px; color:#fff }
+.small{ color:#cbd5e1; font-size:13px; margin-top:6px }
+.req-actions button{ padding:8px 12px; border-radius:6px; border:none; cursor:pointer }
+.req-actions .approve{ background: linear-gradient(90deg,#16a34a,#059669); color:#fff }
+.req-actions .reject{ background: linear-gradient(90deg,#ef4444,#dc2626); color:#fff; margin-left:8px }
+.req-actions button:hover{ opacity:0.95 }
